@@ -1,0 +1,32 @@
+[
+  {
+    "productCode": "001",
+    "productName": "USB Type-C Cable",
+    "category": "Electronics",
+    "price": 299
+  },
+  {
+    "productCode": "002",
+    "productName": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 799
+  },
+  {
+    "productCode": "003",
+    "productName": "Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "productCode": "004",
+    "productName": "Notebook",
+    "category": "Stationery",
+    "price": 120
+  },
+  {
+    "productCode": "005",
+    "productName": "Ball Pen",
+    "category": "Stationery",
+    "price": 20
+  }
+]
